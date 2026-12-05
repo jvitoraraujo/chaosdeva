@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T07:38:17.385Z",
+  "generated": "2026-12-05T23:59:52.193Z",
   "user": "jvitoraraujo",
   "repos": [
     {
@@ -30,13 +30,13 @@
     {
       "name": "Sudoku",
       "description": "Trabalho de Lógica para Computação: resolução de sudoku 9x9 por meio de satisfatibilidade booleana.",
-      "language": "CSS",
+      "language": "Python",
       "topics": [],
       "stargazers_count": 0,
       "forks_count": 0,
       "html_url": "https://github.com/jvitoraraujo/Sudoku",
       "homepage": null,
-      "pushed_at": "2026-12-05T02:31:32Z"
+      "pushed_at": "2026-12-05T22:05:19Z"
     },
     {
       "name": "ATANOR",
