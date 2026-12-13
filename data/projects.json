@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-10T02:57:11.648Z",
+  "generated": "2026-12-13T07:31:47.034Z",
   "user": "jvitoraraujo",
   "repos": [
     {
       "name": "SakuraPlanet",
       "description": "Projeto de fanblog atulizado (2026)",
-      "language": null,
+      "language": "HTML",
       "topics": [
         "html",
         "html-css"
@@ -14,7 +14,7 @@
       "forks_count": 0,
       "html_url": "https://github.com/jvitoraraujo/SakuraPlanet",
       "homepage": "https://sakuraplanetscc.blogspot.com/",
-      "pushed_at": "2026-12-09T13:39:12Z"
+      "pushed_at": "2026-12-12T21:55:23Z"
     },
     {
       "name": "manual-de-tarot",
