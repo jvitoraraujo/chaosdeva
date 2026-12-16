@@ -1,7 +1,18 @@
 {
-  "generated": "2026-12-14T19:02:00.422Z",
+  "generated": "2026-12-16T08:30:03.030Z",
   "user": "jvitoraraujo",
   "repos": [
+    {
+      "name": "manual-de-tarot",
+      "description": "Manual de Tarot em pagina dinamica HTML.",
+      "language": "HTML",
+      "topics": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "html_url": "https://github.com/jvitoraraujo/manual-de-tarot",
+      "homepage": "https://jvitoraraujo.github.io/manual-de-tarot/",
+      "pushed_at": "2026-12-15T23:53:21Z"
+    },
     {
       "name": "SakuraPlanet",
       "description": "Projeto de fanblog atulizado (2026)",
@@ -15,17 +26,6 @@
       "html_url": "https://github.com/jvitoraraujo/SakuraPlanet",
       "homepage": "https://sakuraplanetscc.blogspot.com/",
       "pushed_at": "2026-12-14T01:08:06Z"
-    },
-    {
-      "name": "manual-de-tarot",
-      "description": "Manual de Tarot em pagina dinamica HTML.",
-      "language": "HTML",
-      "topics": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "html_url": "https://github.com/jvitoraraujo/manual-de-tarot",
-      "homepage": "https://jvitoraraujo.github.io/manual-de-tarot/",
-      "pushed_at": "2026-12-09T02:11:38Z"
     },
     {
       "name": "Sudoku",
